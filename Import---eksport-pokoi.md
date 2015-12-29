@@ -1,0 +1,1 @@
+[Instrukcja obsługi modułu importowania / eksportowania danych jest pod tym linkiem.](http://andrewtremblay.com/articles/the-id-field-and-django-import-export/)
